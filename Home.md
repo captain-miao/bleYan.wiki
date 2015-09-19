@@ -129,7 +129,7 @@ mBleHelper = new AppBluetoothHelper(Context context, BleCallback bleCallback);
 	 
 	}
 ```
-##4.release Bluetooth Device
+##5.release Bluetooth Device
 ```
 	mBleHelper.release();
 ```   
